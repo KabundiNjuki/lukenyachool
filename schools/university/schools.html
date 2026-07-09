@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Schools & Programs at Lukenya University — certificates, diplomas and degrees across four faculties: Business & Economics, Education, Pure & Applied Sciences, and Agriculture.">
+  <meta name="theme-color" content="#123D22">
+  <title>Schools &amp; Programs — Lukenya University</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- PRELOADER -->
+  <div class="preloader" id="preloader">
+    <svg class="preloader-shield" viewBox="0 0 100 120" fill="none">
+      <path d="M50 4 92 18v52c0 26-18 42-42 46C26 112 8 96 8 70V18L50 4z" fill="#1F6B3B" stroke="#D89A2E" stroke-width="2.5"/>
+      <circle cx="50" cy="38" r="9" fill="#D89A2E"/>
+      <rect x="47" y="52" width="6" height="14" rx="2" fill="#7A4A1E"/>
+      <circle cx="50" cy="50" r="11" fill="#2E8B57"/>
+      <path d="M28 78c6-4 14-4 22 0 8-4 16-4 22 0v10c-6-4-14-4-22 0-8-4-16-4-22 0V78z" fill="#FAF7F2" stroke="#D89A2E" stroke-width="1.4"/>
+    </svg>
+  </div>
+
+  <!-- HEADER (injected by includes.js) -->
+  <div id="header-slot"></div>
+
+  <main>
+    <!-- ============ PAGE HERO ============ -->
+    <section class="page-hero">
+      <img src="https://ik.imagekit.io/4psazwztd/tr:w-1920,q-80/lukenya/lukenya/LUKENYA%20UNI/registration%20(2).jpg?updatedAt=1783075637869" alt="Students registering for programmes at Lukenya University">
+      <div class="page-hero-overlay"></div>
+      <div class="container page-hero-content">
+        <span class="eyebrow eyebrow-center" style="color:var(--lu-gold)">Academics</span>
+        <h1>Schools &amp; Programs</h1>
+      </div>
+    </section>
+
+    <!-- ============ INTRO ============ -->
+    <section class="section">
+      <div class="container">
+        <div class="heading-group center reveal">
+          <span class="eyebrow eyebrow-center">Four Faculties</span>
+          <h2 class="section-title">Find the programme that fits your future</h2>
+          <p class="section-desc">From certificates and diplomas to bachelor's degrees, Lukenya University offers pathways across four schools — each grounded in mentorship, hands-on practice and service to community. Explore what you can study, then take the next step toward applying.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SCHOOLS GRID (FILTERABLE) ============ -->
+    <section class="section section-white" style="padding-top:0">
+      <div class="container">
+        <!-- Filter tabs -->
+        <div class="filter-tabs" data-filter-group data-filter-target="#schools-list" style="margin-bottom:3rem">
+          <button class="filter-tab active" data-filter="all">All</button>
+          <button class="filter-tab" data-filter="business">Business &amp; Economics</button>
+          <button class="filter-tab" data-filter="education">Education</button>
+          <button class="filter-tab" data-filter="science">Pure &amp; Applied Sciences</button>
+          <button class="filter-tab" data-filter="agriculture">Agriculture</button>
+        </div>
+
+        <!-- Schools list -->
+        <div id="schools-list" class="grid grid-4">
+
+          <!-- Business & Economics -->
+          <div data-category="business" class="reveal">
+            <div class="card card-hover school-card" style="height:100%">
+              <div class="school-card-icon" style="background:linear-gradient(135deg,var(--lu-green),var(--lu-green-dark))">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              </div>
+              <h3>School of Business &amp; Economics</h3>
+              <p class="school-tagline">Building ethical leaders for a dynamic economy.</p>
+              <p class="school-blurb">From accounting to commerce and IT, our programmes blend theory with real-world practice — preparing graduates who can lead, analyse and create value across every sector.</p>
+              <ul class="programme-list">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Bachelor of Commerce</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Bachelor of Economics</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Bachelor of Business Information Technology</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Diploma in Business Management</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Diploma in Accountancy</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> CPA Review &amp; Short Courses</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Education -->
+          <div data-category="education" class="reveal reveal-delay-1">
+            <div class="card card-hover school-card" style="height:100%">
+              <div class="school-card-icon" style="background:linear-gradient(135deg,var(--lu-gold),var(--lu-gold-light))">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+              <h3>School of Education</h3>
+              <p class="school-tagline">Shaping the educators of tomorrow.</p>
+              <p class="school-blurb">Rooted in our heritage as a teacher-training institution, we prepare compassionate, skilled teachers for primary, secondary and early-childhood classrooms across Kenya.</p>
+              <ul class="programme-list">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Bachelor of Education (Arts)</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Bachelor of Education (Science)</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Bachelor of Education (Early Childhood)</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Diploma in Education (Primary)</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Diploma in ECDE</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Certificate in ECDE</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Pure & Applied Sciences -->
+          <div data-category="science" class="reveal reveal-delay-2">
+            <div class="card card-hover school-card" style="height:100%">
+              <div class="school-card-icon" style="background:linear-gradient(135deg,var(--lukenya-purple),var(--lu-green))">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.31"/><path d="M14 9.3V1.99"/><path d="M8.5 2h7"/><path d="M14 9.3a6.5 6.5 0 1 1-4 0"/><path d="M5.52 16h12.96"/></svg>
+              </div>
+              <h3>School of Pure &amp; Applied Sciences</h3>
+              <p class="school-tagline">Discovery in service of society.</p>
+              <p class="school-blurb">From environmental science to computing and statistics, our programmes equip students to solve real problems with rigour, curiosity and a commitment to sustainable development.</p>
+              <ul class="programme-list">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> BSc Environmental Science</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> BSc Computer Science</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> BSc Information Technology</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> BSc Mathematics &amp; Statistics</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Diploma in Information Technology</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Diploma in Applied Statistics</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Agriculture -->
+          <div data-category="agriculture" class="reveal reveal-delay-3">
+            <div class="card card-hover school-card" style="height:100%">
+              <div class="school-card-icon" style="background:linear-gradient(135deg,var(--lu-green-dark),var(--lu-gold))">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.7 3-10"/><path d="M9.5 9.5c.5-1 1.5-1 2 0 .5 1 .5 2 0 2.5-1 1-2 1-2.5 0-.5-.5-.5-1.5 0-2.5"/><path d="M14 20c-5.5-2.5-.8-6.7-3-10"/></svg>
+              </div>
+              <h3>School of Agriculture &amp; Natural Resource Management</h3>
+              <p class="school-tagline">Cultivating food security and sustainability.</p>
+              <p class="school-blurb">Set against the landscapes of Makueni, our agriculture programmes blend field practice with science — training graduates to feed communities and steward natural resources.</p>
+              <ul class="programme-list">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> BSc Agriculture</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> BSc Horticulture</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> BSc Natural Resource Management</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Diploma in Agriculture</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Diploma in Agribusiness Management</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Certificate in Agribusiness</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ZIG-ZAG: SCHOOLS IN DEPTH ============ -->
+    <section class="section section-white" style="padding-top:0">
+      <div class="container">
+
+        <!-- Business & Economics -->
+        <div class="two-col reveal" style="margin-bottom:5rem">
+          <div style="position:relative;overflow:hidden;border-radius:var(--radius-xl);box-shadow:var(--shadow-lift)">
+            <img src="https://ik.imagekit.io/4psazwztd/tr:w-1920,q-80/lukenya/lukenya/LUKENYA%20UNI/registration.jpg?updatedAt=1783075633669" alt="School of Business & Economics at Lukenya University" style="height:420px;width:100%;object-fit:cover">
+            <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(14,46,26,0.4),transparent)"></div>
+          </div>
+          <div>
+            <span class="eyebrow">School 01</span>
+            <h2 class="section-title">School of Business &amp; Economics</h2>
+            <p style="margin-top:0.75rem;font-family:var(--font-heading);font-weight:600;color:var(--lu-gold)">Building ethical leaders for a dynamic economy.</p>
+            <p style="margin-top:1rem;color:rgba(26,26,26,0.7);line-height:1.7">Our business school prepares students to navigate and shape a fast-changing economic landscape. Through case work, industry attachments and CPA-aligned training, graduates leave ready to lead in commerce, finance, technology and enterprise.</p>
+            <a href="#schools-list" class="link-arrow" style="margin-top:1.5rem">View programmes <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
+        </div>
+
+        <!-- Education (reversed) -->
+        <div class="two-col reveal" style="margin-bottom:5rem;direction:rtl">
+          <div style="position:relative;overflow:hidden;border-radius:var(--radius-xl);box-shadow:var(--shadow-lift);direction:ltr">
+            <img src="https://ik.imagekit.io/4psazwztd/tr:w-1920,q-80/lukenya/lukenya/LUKENYA%20UNI/registration.jpg?updatedAt=1783075633669" alt="School of Education at Lukenya University" style="height:420px;width:100%;object-fit:cover">
+            <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(14,46,26,0.4),transparent)"></div>
+          </div>
+          <div style="direction:ltr">
+            <span class="eyebrow">School 02</span>
+            <h2 class="section-title">School of Education</h2>
+            <p style="margin-top:0.75rem;font-family:var(--font-heading);font-weight:600;color:var(--lu-gold)">Shaping the educators of tomorrow.</p>
+            <p style="margin-top:1rem;color:rgba(26,26,26,0.7);line-height:1.7">Education is where Lukenya began. Today we train teachers for arts, science and early-childhood classrooms — combining pedagogy, practicum and a deep commitment to the communities our graduates will serve.</p>
+            <a href="#schools-list" class="link-arrow" style="margin-top:1.5rem">View programmes <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
+        </div>
+
+        <!-- Pure & Applied Sciences -->
+        <div class="two-col reveal" style="margin-bottom:5rem">
+          <div style="position:relative;overflow:hidden;border-radius:var(--radius-xl);box-shadow:var(--shadow-lift)">
+            <img src="https://ik.imagekit.io/4psazwztd/tr:w-1920,q-80/lukenya/lukenya/LUKENYA%20UNI/registration.jpg?updatedAt=1783075633669" alt="School of Pure & Applied Sciences at Lukenya University" style="height:420px;width:100%;object-fit:cover">
+            <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(14,46,26,0.4),transparent)"></div>
+          </div>
+          <div>
+            <span class="eyebrow">School 03</span>
+            <h2 class="section-title">School of Pure &amp; Applied Sciences</h2>
+            <p style="margin-top:0.75rem;font-family:var(--font-heading);font-weight:600;color:var(--lu-gold)">Discovery in service of society.</p>
+            <p style="margin-top:1rem;color:rgba(26,26,26,0.7);line-height:1.7">Whether modelling environmental systems, building software or analysing data, our science students learn to turn knowledge into solutions. Labs, fieldwork and project-based learning keep discovery firmly anchored in real impact.</p>
+            <a href="#schools-list" class="link-arrow" style="margin-top:1.5rem">View programmes <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
+        </div>
+
+        <!-- Agriculture (reversed) -->
+        <div class="two-col reveal" style="direction:rtl">
+          <div style="position:relative;overflow:hidden;border-radius:var(--radius-xl);box-shadow:var(--shadow-lift);direction:ltr">
+            <img src="https://ik.imagekit.io/4psazwztd/tr:w-1920,q-80/lukenya/lukenya/LUKENYA%20UNI/registration.jpg?updatedAt=1783075633669" alt="School of Agriculture & Natural Resource Management at Lukenya University" style="height:420px;width:100%;object-fit:cover">
+            <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(14,46,26,0.4),transparent)"></div>
+          </div>
+          <div style="direction:ltr">
+            <span class="eyebrow">School 04</span>
+            <h2 class="section-title">School of Agriculture &amp; Natural Resource Management</h2>
+            <p style="margin-top:0.75rem;font-family:var(--font-heading);font-weight:600;color:var(--lu-gold)">Cultivating food security and sustainability.</p>
+            <p style="margin-top:1rem;color:rgba(26,26,26,0.7);line-height:1.7">Set amid the farmlands and rangelands of Makueni, our agriculture school trains graduates in crop science, horticulture, agribusiness and natural-resource stewardship — practical learning for a food-secure, sustainable future.</p>
+            <a href="#schools-list" class="link-arrow" style="margin-top:1.5rem">View programmes <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="section section-cream">
+      <div class="container">
+        <div class="heading-group center reveal">
+          <span class="eyebrow eyebrow-center">Next Step</span>
+          <h2 class="section-title">Ready to Apply?</h2>
+          <p class="section-desc">Whether you've found your programme or you're still exploring, our admissions team is here to help. Start your application or reach out — we'll walk you through every step.</p>
+          <div style="margin-top:2rem;display:flex;flex-wrap:wrap;gap:0.75rem;justify-content:center">
+            <a href="admissions.html" class="btn btn-green">How to Apply <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            <a href="contact.html" class="btn btn-gold">Talk to Admissions</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (injected by includes.js) -->
+  <div id="footer-slot"></div>
+
+  <script src="assets/js/includes.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transport — Safe & Reliable School Transport | The Lukenya Schools</title>
+  <meta name="description" content="Safe, reliable and comfortable school transport from The Lukenya Schools. Explore our transport zones, pickup points, fees per term, and safety standards.">
+  <meta property="og:title" content="Transport — The Lukenya Schools">
+  <meta property="og:description" content="Safe, reliable and comfortable school transport across Athi River, Kitengela, Syokimau, Machakos and surrounding areas.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/transport/bus-1.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="https://ik.imagekit.io/4psazwztd/tr:w-400,q-80/lukenya/lukenya/lukenya%20jss/LOGO.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/transport.css">
+</head>
+<body>
+  <div id="preloader-mount"></div>
+  <div id="header-mount"></div>
+
+  <main>
+    <!-- HERO -->
+    <section class="tp-hero" aria-label="Transport hero">
+      <div class="tp-hero-bg" style="background-image:url('/transport/bus-1.jpg')"></div>
+      <div class="container tp-hero-inner">
+        <span class="tp-eyebrow">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M8 6v6M16 6v6M2 12h20M4 18a2 2 0 012-2h12a2 2 0 012 2v0a2 2 0 01-2 2H6a2 2 0 01-2-2v0z"/></svg>
+          Lukenya Schools Transport
+        </span>
+        <h1>Safe, Reliable &amp; Comfortable School Transport</h1>
+        <p class="tp-hero-sub">Our dedicated fleet picks students up from their homes every morning and drops them off in the afternoon — supervised, safety-checked, and on time, every day.</p>
+        <div class="tp-hero-ctas">
+          <a class="btn btn-primary" href="#tp-charges">View Routes &amp; Fees →</a>
+          <a class="btn btn-outline" href="#tp-contact" style="border-color:#fff;color:#fff">Enquire About Transport</a>
+        </div>
+        <div class="tp-hero-stats">
+          <div class="tp-hero-stat"><strong>6</strong><span>Transport Zones</span></div>
+          <div class="tp-hero-stat"><strong>30+</strong><span>Pickup Points</span></div>
+          <div class="tp-hero-stat"><strong>100%</strong><span>Supervised Journeys</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTRO + CAROUSEL -->
+    <section class="tp-section" id="tp-info">
+      <div class="container tp-info-grid">
+        <div class="tp-info-card">
+          <span class="tp-kicker">A Safer School Run</span>
+          <h2 class="tp-section-title">Safe School Transport</h2>
+          <p>We have a safe transport system that picks students from their homes every morning and drops them off in the afternoon.</p>
+          <p>Our school buses are fitted with safety belts and first-aid equipment to ensure the safety of every learner. Each vehicle is accompanied by a trained transport minder who supervises pupils throughout the journey.</p>
+          <div class="tp-info-pills">
+            <span class="tp-info-pill">✓ Seat belts on every seat</span>
+            <span class="tp-info-pill">✓ On-board first-aid kit</span>
+            <span class="tp-info-pill">✓ Trained transport minder</span>
+            <span class="tp-info-pill">✓ Door-to-door service</span>
+            <span class="tp-info-pill">✓ Regular vehicle checks</span>
+          </div>
+        </div>
+
+        <div class="tp-carousel" aria-label="Bus fleet gallery">
+          <div class="tp-carousel-track">
+            <div class="tp-carousel-slide">
+              <img src="/transport/bus-1.jpg" alt="Lukenya Schools bus at campus with students boarding" loading="lazy">
+              <div class="tp-carousel-cap">Daily campus arrival</div>
+            </div>
+            <div class="tp-carousel-slide">
+              <img src="/transport/bus-2.jpg" alt="Lukenya Schools bus on the route" loading="lazy">
+              <div class="tp-carousel-cap">On the school route</div>
+            </div>
+            <div class="tp-carousel-slide">
+              <img src="/transport/bus-3.jpg" alt="Lukenya Schools bus fleet" loading="lazy">
+              <div class="tp-carousel-cap">Part of our fleet</div>
+            </div>
+          </div>
+          <button class="tp-carousel-btn prev" aria-label="Previous slide">‹</button>
+          <button class="tp-carousel-btn next" aria-label="Next slide">›</button>
+          <div class="tp-carousel-dots">
+            <span class="tp-carousel-dot active"></span>
+            <span class="tp-carousel-dot"></span>
+            <span class="tp-carousel-dot"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAP -->
+    <section class="tp-section" id="tp-map-section" style="background:linear-gradient(180deg,#fff,var(--lukenya-cream))">
+      <div class="container">
+        <span class="tp-kicker">Interactive Route Map</span>
+        <h2 class="tp-section-title">Explore our transport zones</h2>
+        <p class="tp-section-lead">Click any pickup point to see the zone, the areas it covers, and the fee per term. Zoom and drag to explore. Colours match the zone cards below.</p>
+
+        <div class="tp-map-wrap">
+          <svg id="tp-map" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Interactive transport zone map"></svg>
+          <div class="tp-map-controls">
+            <button id="tp-zoom-in" aria-label="Zoom in">＋</button>
+            <button id="tp-zoom-out" aria-label="Zoom out">−</button>
+            <button id="tp-zoom-reset" aria-label="Reset view">⟳</button>
+          </div>
+          <div id="tp-map-pop" class="tp-map-pop" role="dialog" aria-live="polite"></div>
+        </div>
+
+        <div class="tp-map-legend" id="tp-legend">
+          <span class="tp-legend-item"><span class="tp-legend-swatch" style="background:#3B2A5E"></span>Zone 1</span>
+          <span class="tp-legend-item"><span class="tp-legend-swatch" style="background:#5A4182"></span>Zone 2</span>
+          <span class="tp-legend-item"><span class="tp-legend-swatch" style="background:#C6273F"></span>Zone 3</span>
+          <span class="tp-legend-item"><span class="tp-legend-swatch" style="background:#2D7D46"></span>Zone 4</span>
+          <span class="tp-legend-item"><span class="tp-legend-swatch" style="background:#C47A1B"></span>Zone 5</span>
+          <span class="tp-legend-item"><span class="tp-legend-swatch" style="background:#0F6BA0"></span>Zone 6</span>
+          <span class="tp-legend-item"><span class="tp-legend-swatch" style="background:#241A3D"></span>Lukenya Campus</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ZONE CARDS + SEARCH -->
+    <section class="tp-section" id="tp-zones-section">
+      <div class="container">
+        <span class="tp-kicker">Pickup Points &amp; Fees</span>
+        <h2 class="tp-section-title">Find your route</h2>
+        <p class="tp-section-lead">Search by estate name or filter by zone. Tap a card to expand the full list of areas covered.</p>
+
+        <div class="tp-filterbar">
+          <label class="tp-search">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+            <input id="tp-search" type="search" placeholder="Search estate or pickup point…" aria-label="Search transport routes">
+          </label>
+          <div class="tp-chips" role="tablist" aria-label="Filter by zone">
+            <button class="tp-chip active" data-zone="all">All Zones</button>
+            <button class="tp-chip" data-zone="1">Zone 1</button>
+            <button class="tp-chip" data-zone="2">Zone 2</button>
+            <button class="tp-chip" data-zone="3">Zone 3</button>
+            <button class="tp-chip" data-zone="4">Zone 4</button>
+            <button class="tp-chip" data-zone="5">Zone 5</button>
+            <button class="tp-chip" data-zone="6">Zone 6</button>
+          </div>
+        </div>
+
+        <div class="tp-zones" id="tp-zones"></div>
+      </div>
+    </section>
+
+    <!-- CHARGES TABLE -->
+    <section class="tp-section" id="tp-charges" style="background:var(--lukenya-cream)">
+      <div class="container">
+        <span class="tp-kicker">Term Fees</span>
+        <h2 class="tp-section-title">Transport charges</h2>
+        <p class="tp-section-lead">All fees are per term and cover door-to-door pickup and afternoon drop-off, supervised by our transport minders.</p>
+
+        <div class="tp-table-wrap">
+          <table class="tp-charges-table" aria-label="Transport charges by zone">
+            <thead>
+              <tr><th>Zone</th><th>Areas Covered</th><th>Fee per Term</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><span class="tp-tag" style="background:#3B2A5E">Zone 1</span></td><td>Simba Cement, Green Park, Daystar University, Lukenya Boys, Lukenya Girls, Lukenya Getaway, Game Ranch / Swara (Pick &amp; Drop at Small World)</td><td class="fee">Ksh 16,000</td></tr>
+              <tr><td><span class="tp-tag" style="background:#5A4182">Zone 2</span></td><td>Karibu Homes, Lukenya Hills Park, Paradise Park, Gimo, Sidai Estate, NHC, Stoni Athi Estate, Moke Gardens (Daystar)</td><td class="fee">Ksh 21,000</td></tr>
+              <tr><td><span class="tp-tag" style="background:#C6273F">Zone 3</span></td><td>Athi River Market, KMC, Makadara, Senior Staff, Everest Park, Greatwall (Athi River), Sunset Boulevard, Crystal Rivers, Mua Hills, Kiasa (Makutano), Sabaki (Pick &amp; Drop at Signature Mall)</td><td class="fee">Ksh 23,000</td></tr>
+              <tr><td><span class="tp-tag" style="background:#2D7D46">Zone 4</span></td><td>Machakos Town, Machakos Kithini, Katalembo, Kitengela EPZ</td><td class="fee">Ksh 25,000</td></tr>
+              <tr><td><span class="tp-tag" style="background:#C47A1B">Zone 5</span></td><td>Kitengela (Pick &amp; Drop at Old Naivas Kitengela)</td><td class="fee">Ksh 29,000</td></tr>
+              <tr><td><span class="tp-tag" style="background:#0F6BA0">Zone 6</span></td><td>Syokimau (Pick &amp; Drop at Gateway Mall and Shell Petrol Station, Katani)</td><td class="fee">Ksh 30,000</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div style="margin-top:var(--sp-3);display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn btn-outline" href="#" onclick="alert('Transport routes PDF will be available soon.');return false;">
+            📄 Download Transport Routes (PDF)
+          </a>
+          <a class="btn btn-outline" href="#" onclick="alert('Transport policy PDF will be available soon.');return false;">
+            📘 Download Transport Policy (PDF)
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SAFETY -->
+    <section class="tp-section" id="tp-safety">
+      <div class="container">
+        <span class="tp-kicker">Safety First</span>
+        <h2 class="tp-section-title">A safer journey, every day</h2>
+        <p class="tp-section-lead">From the moment a child boards to the moment they arrive home, safety guides every part of the journey.</p>
+
+        <div class="tp-safety-grid">
+          <div class="tp-safety-card">
+            <div class="tp-safety-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 8l6 8 6-8M6 20h12"/></svg></div>
+            <h4>Seat Belts</h4><p>Every seat on every bus is fitted with a safety belt.</p>
+          </div>
+          <div class="tp-safety-card">
+            <div class="tp-safety-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></div>
+            <h4>First-Aid Equipment</h4><p>Fully stocked on-board first-aid kits, checked regularly.</p>
+          </div>
+          <div class="tp-safety-card">
+            <div class="tp-safety-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+            <h4>Trained Minder</h4><p>A trained transport minder supervises pupils on every trip.</p>
+          </div>
+          <div class="tp-safety-card">
+            <div class="tp-safety-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <h4>Safe Pickup &amp; Drop-off</h4><p>Designated pickup points close to home for easy access.</p>
+          </div>
+          <div class="tp-safety-card">
+            <div class="tp-safety-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <h4>On-Time Service</h4><p>Reliable schedules parents can plan the day around.</p>
+          </div>
+          <div class="tp-safety-card">
+            <div class="tp-safety-icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></div>
+            <h4>Regular Maintenance</h4><p>Vehicles are inspected and serviced on a strict schedule.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="tp-section" id="tp-faq" style="background:var(--lukenya-cream)">
+      <div class="container">
+        <span class="tp-kicker">FAQ</span>
+        <h2 class="tp-section-title" style="text-align:center">Frequently asked questions</h2>
+        <p class="tp-section-lead" style="text-align:center;margin-left:auto;margin-right:auto">Answers to what parents ask most about transport.</p>
+
+        <div class="tp-faq">
+          <div class="tp-faq-item">
+            <button class="tp-faq-q" aria-expanded="false">How do I sign my child up for transport? <span class="plus">+</span></button>
+            <div class="tp-faq-a"><p>Reach out via the enquiry form below or contact the school office. We will confirm the closest pickup point and next steps.</p></div>
+          </div>
+          <div class="tp-faq-item">
+            <button class="tp-faq-q" aria-expanded="false">Is my child supervised on the bus? <span class="plus">+</span></button>
+            <div class="tp-faq-a"><p>Yes. Every bus travels with a trained transport minder who supervises pupils throughout the journey.</p></div>
+          </div>
+          <div class="tp-faq-item">
+            <button class="tp-faq-q" aria-expanded="false">Are seat belts and first aid available? <span class="plus">+</span></button>
+            <div class="tp-faq-a"><p>Every seat is fitted with a seat belt, and each bus carries a fully stocked first-aid kit.</p></div>
+          </div>
+          <div class="tp-faq-item">
+            <button class="tp-faq-q" aria-expanded="false">Do fees change by term? <span class="plus">+</span></button>
+            <div class="tp-faq-a"><p>Fees are set per term. Any changes are communicated in advance to parents by the school office.</p></div>
+          </div>
+          <div class="tp-faq-item">
+            <button class="tp-faq-q" aria-expanded="false">My estate isn't listed — can I still enquire? <span class="plus">+</span></button>
+            <div class="tp-faq-a"><p>Yes, please contact us. Where possible we can extend nearby routes or advise on the closest pickup point.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / CTA -->
+    <section class="tp-section" id="tp-contact">
+      <div class="container">
+        <div class="tp-cta">
+          <div>
+            <h3>Enquire about school transport</h3>
+            <p>Speak with our transport office to confirm your closest pickup point, fees, and available seats for the coming term.</p>
+            <div class="tp-cta-actions">
+              <a class="btn btn-primary" href="/contact.html" style="background:#fff;color:var(--lukenya-purple-dark)">Contact the Transport Office →</a>
+              <a class="btn btn-outline" href="tel:+254020206456">Call +254 020 206 45 66</a>
+            </div>
+          </div>
+          <aside class="tp-cta-side" aria-label="Transport office">
+            <h4>Transport Office</h4>
+            <div class="item">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.86 6.18a2 2 0 012-2.18h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L9.91 11a16 16 0 006.07 6.07l1.17-1.17a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+              <span>+254 020 206 45 66</span>
+            </div>
+            <div class="item">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <span>transport@lukenyaschools.ac.ke</span>
+            </div>
+            <div class="item">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Athi River, Machakos County</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+
+  <script type="module" src="/assets/js/main.js"></script>
+  <script type="module" src="/assets/js/transport.js"></script>
+</body>
+</html>
